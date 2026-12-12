@@ -275,7 +275,18 @@ const logicData = {
             excerpt: "指出 Viva City 的现有局限，并为其规划了向数字化“网络城市”转型的组织架构、居民服务及用户增长策略。",
             // 英文内部的单引号改成了反斜杠转义的 \" \"
             excerpt_en: "This proposal identifies the limitations of Viva City and outlines a strategic framework to transition it into a digital \"Network City\" with robust organizational structures and user growth plans." 
-        }
+        },
+        { 
+            id: "other-2026-zuzalu-lecture-series-on-life-engineering-and-human-future",
+            title: "生命工程与人类的未来系列演讲", 
+            title_en: "Lecture Series on Engineering Life and the Future of Humanity",
+            date: "2026-12-12", 
+            // 中文内部的单引号改成了中文双引号 “ ”，不需要转义
+            excerpt: "五场演讲围绕极端延寿、生物永生、系统化抗衰老工程、心理健康以及人工智能时代的人类发展展开。从个体的长寿策略出发，深入生命衰老的底层机制与生物工程技术，再延伸至人格、精神健康、人类价值与文明的未来。",
+            // 英文内部的单引号改成了反斜杠转义的 \" \"
+            excerpt_en: "Five lectures explore radical life extension, biological immortality, systematic anti-aging engineering, mental health, and human development in the age of artificial intelligence. Beginning with personal longevity strategies, the series delves into the fundamental mechanisms of biological aging and bioengineering technologies, before extending its focus to personality, mental health, human values, and the future of civilization." 
+        },
+
         
     ]
 };
