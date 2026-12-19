@@ -1,6 +1,6 @@
 
 　　此文是我在2026年泰国Zuzalu社区的一系列在线演讲的导读。演讲PPT已放入网盘：
-https://drive.google.com/drive/folders/1_46DKmX4xH7V9BhMCTKr9oJ1-JH4lce4?usp=sharing
+　　https://pan.baidu.com/s/1-YgaLZytM_mJJnRqh49FRg?pwd=cfpb
 
 　　这五场演讲围绕极端延寿、生物永生、系统化抗衰老工程、心理健康以及人工智能时代的人类发展展开。从个体的长寿策略出发，深入生命衰老的底层机制与生物工程技术，再延伸至人格、精神健康、人类价值与文明的未来。
 　　贯穿这五场演讲的一个核心命题是：人类能否通过科学技术突破自然演化赋予我们的生理与心理局限，从而获得更长久、更健康、更有意义的生命？
