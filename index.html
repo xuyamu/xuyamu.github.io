@@ -260,10 +260,11 @@
 
             <footer class="site-footer w-full py-32 px-8 text-center">
                 <div class="max-w-4xl mx-auto">
-                    <button class="border border-[#608BC1] text-[#608BC1] px-16 py-6 hover:bg-[#608BC1] hover:text-white transition-all duration-1000 text-xs tracking-[0.4em] font-bold mb-20 mx-auto" 
-                            data-i18n="initiate_partnership">
-                        INITIATE PARTNERSHIP
-                    </button>
+                    <a href="yamu-map/yamu-map.html"
+                       class="inline-block border border-[#608BC1] text-[#608BC1] px-16 py-6 hover:bg-[#608BC1] hover:text-white transition-all duration-1000 text-xs tracking-[0.4em] font-bold mb-20 mx-auto"
+                       data-i18n="view_thought_map">
+                        思想图谱
+                    </a>
 
                     <div class="mb-20 space-y-10">
                         <div class="text-sm tracking-[0.2em]">
@@ -295,6 +296,13 @@
     <script src="assets/js/narrative-data.js?v=20260727_02"></script>
 
     <script src="assets/js/lang-data.js?v=20260627"></script>
+    <script>
+        // 思想图谱入口的中英文文案
+        if (typeof uiTranslations !== 'undefined') {
+            if (uiTranslations.zh) uiTranslations.zh.view_thought_map = '思想图谱';
+            if (uiTranslations.en) uiTranslations.en.view_thought_map = 'THOUGHT MAP';
+        }
+    </script>
     <script src="assets/js/i18n.js"></script>
 
     <script src="assets/js/router.js"></script>
